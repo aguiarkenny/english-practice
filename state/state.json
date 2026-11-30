@@ -1,8 +1,8 @@
 {
   "reading_level": 1,
   "writing_level": 1,
-  "session_count": 106,
-  "last_session_date": "2026-11-27",
+  "session_count": 107,
+  "last_session_date": "2026-11-30",
   "topic_history": [
     {
       "topic": "data science",
@@ -533,6 +533,11 @@
       "topic": "sales compensation",
       "subtopic": "commission plan design",
       "date": "2026-11-27"
+    },
+    {
+      "topic": "revenue operations",
+      "subtopic": "pipeline forecasting",
+      "date": "2026-11-30"
     }
   ],
   "recent_writing_scores": [
@@ -595,11 +600,11 @@
     "3. **Wrong verb form after auxiliary or complement structures** — e.g., \"allows models handling\" instead of \"allows models to handle,\" and \"while uses\" instead of \"while using.\" Student needs reinforcement of infinitive and gerund complement rules in English."
   ],
   "pending_evaluation": {
-    "session_num": 106,
-    "topic": "sales compensation",
-    "subtopic": "commission plan design",
-    "article": "**Commission Plan Design: Why Simplicity Often Beats Sophistication**\n\nMany sales organizations fall into the same trap. They build commission plans that are technically elegant but practically confusing. The result? Sales reps spend more time calculating their potential earnings than actually selling.\n\nGood commission plan design starts with one question: what behavior do you want to drive? If the answer is \"close more deals,\" then the plan should reward closed deals — clearly, directly, and without too many conditions. Every time you add a modifier, an accelerator tier, or a product-specific multiplier, you create cognitive load for the sales team. Research from the Alexander Group, a sales consulting firm, suggests that reps who cannot explain their own compensation plan in two minutes are significantly less motivated by it.\n\nConsider a mid-sized SaaS company with three revenue segments: new business, renewals, and upsell. A common mistake is to assign different commission rates to each segment without explaining the strategic logic. If renewals pay 3% and new business pays 8%, reps will naturally prioritize new business — even when the company's actual retention problem is more urgent. Commission rates send signals. Sales leaders need to design those signals intentionally.\n\nQuota attainment thresholds are another critical design decision. Most plans pay nothing below 50% of quota, then apply a standard rate from 50% to 100%, and then accelerate above 100%. This \"three-zone\" structure is widely used because it protects company margin while still motivating reps across different performance levels. However, the threshold percentages must reflect realistic expectations. Setting the floor too high discourages underperformers before they can recover. Setting it too low removes urgency.\n\nTiming also matters. Plans paid monthly create more frequent feedback loops than plans paid quarterly. For early-stage companies or new sales hires, monthly payouts can reinforce positive selling habits faster. For enterprise sales teams with longer deal cycles, quarterly payouts may better match the rhythm of the business.\n\nFinally, commission plans must be documented in plain language. Legal precision is important, but clarity is essential. If a rep needs to ask their manager how to interpret a clause every time they close a deal, the plan is not working. Some companies now publish short video explainers alongside written plan documents. This combination reduces confusion and builds trust with the sales team.\n\nThe best commission plans are not the most complex ones. They are the ones that make the right behavior obvious, predictable, and rewarding.",
-    "writing_task": "Write **2–3 sentences** summarizing the main argument of the article.\n\nYour sentences should answer these questions:\n- What is the central problem the article describes?\n- What solution or principle does the author recommend?\n- What is one example or detail from the article that supports this idea?\n\nUse your own words as much as possible. You do not need to use all five vocabulary terms below, but try to use at least one.",
-    "date": "2026-11-27"
+    "session_num": 107,
+    "topic": "revenue operations",
+    "subtopic": "pipeline forecasting",
+    "article": "**Pipeline Forecasting: Why Most Sales Teams Are Getting It Wrong**\n\nPipeline forecasting is one of the most important activities in revenue operations. It answers a simple question: how much revenue will the company close this quarter? But despite its importance, most sales teams still rely on methods that are outdated and unreliable.\n\nThe most common approach is called the **stage-weighted forecast**. In this method, each deal receives a probability based on its current sales stage. A deal in \"discovery\" might get 20%, while a deal in \"contract review\" might get 80%. The final forecast is the sum of all deal values multiplied by their probabilities. This sounds logical, but there is a serious problem. These probabilities are often set once and never updated. They reflect company assumptions, not actual historical data.\n\nConsider this example. A SaaS company assigns 70% probability to deals in the \"verbal commitment\" stage. But when a revenue operations analyst looks at the historical data, they discover that only 45% of deals at that stage actually closed. The forecast has been systematically optimistic for months. Sales leadership believed they were on track, but they were consistently missing targets.\n\nThis is where **data-driven forecasting** becomes essential. Instead of using fixed stage probabilities, modern RevOps teams build models based on real conversion rates. They analyze how many deals at each stage actually converted to closed-won, broken down by deal size, industry, or sales rep. This approach produces forecasts that are grounded in evidence, not intuition.\n\nAnother critical factor is **pipeline coverage**. This metric compares the total value of open pipeline to the revenue target. A common rule of thumb is that you need 3x to 4x pipeline coverage to reliably hit your number. If your quarterly target is $1 million, you should have $3 to $4 million in active opportunities. Without sufficient coverage, even a perfectly calibrated model will predict a miss.\n\nLeading revenue operations teams are also incorporating **activity signals** into their forecasts. These signals include email response rates, meeting frequency, and stakeholder engagement. A deal may be in an advanced stage, but if the champion has stopped responding for two weeks, that is a warning sign. Tools like Clari, Gong, and Salesforce Einstein now capture these behavioral signals automatically.\n\nThe goal of modern pipeline forecasting is not just accuracy. It is speed and actionability. A forecast delivered on the last day of the quarter is useless. RevOps teams need rolling weekly forecasts so that sales managers can intervene early, re-prioritize deals, or adjust coverage before it is too late.\n\nThe best forecasting systems combine historical data, pipeline coverage analysis, and real-time activity signals. Teams that build this discipline gain a significant competitive advantage. They stop being surprised by their results — and start shaping them.",
+    "writing_task": "Read the section about the SaaS company example, where stage probabilities did not match historical data. Write **2–3 sentences** responding to these questions:\n\n- What did you find most interesting about this example?\n- Why do you think this kind of mistake happens so often in real companies?\n\nUse your own words. Try to use at least one of the following phrases: *\"I found it interesting that…\"* / *\"This can happen because…\"* / *\"In my experience…\"*\n\n**Example of what a good response looks like:**\n*\"I found it interesting that a small assumption — the wrong probability — can mislead an entire leadership team for months. This can happen because people trust the system without questioning where the numbers came from.\"*\n\nNow write your own version.",
+    "date": "2026-11-30"
   }
 }
