@@ -1,8 +1,8 @@
 {
   "reading_level": 1,
   "writing_level": 1,
-  "session_count": 108,
-  "last_session_date": "2026-12-02",
+  "session_count": 109,
+  "last_session_date": "2026-12-03",
   "topic_history": [
     {
       "topic": "data science",
@@ -543,6 +543,11 @@
       "topic": "sales compensation",
       "subtopic": "SPIFs and accelerators",
       "date": "2026-12-02"
+    },
+    {
+      "topic": "revenue operations",
+      "subtopic": "lead scoring models",
+      "date": "2026-12-03"
     }
   ],
   "recent_writing_scores": [
@@ -605,11 +610,11 @@
     "3. **Wrong verb form after auxiliary or complement structures** — e.g., \"allows models handling\" instead of \"allows models to handle,\" and \"while uses\" instead of \"while using.\" Student needs reinforcement of infinitive and gerund complement rules in English."
   ],
   "pending_evaluation": {
-    "session_num": 108,
-    "topic": "sales compensation",
-    "subtopic": "SPIFs and accelerators",
-    "article": "**SPIFs and Accelerators: The Short-Term Engines Behind Sales Performance**\n\nSales compensation plans are built for the long game. Base salaries and standard commissions reward consistent performance over months and quarters. But sometimes a business needs results *now* — a product launch, a slow quarter, an inventory surplus. That is where SPIFs and accelerators come in.\n\nA SPIF stands for Sales Performance Incentive Fund. It is a short-term cash bonus designed to motivate salespeople to focus on a specific goal immediately. For example, a software company might offer a $500 SPIF for every new enterprise license sold during a single month. The goal is simple: shift attention, change behavior, generate results fast.\n\nSPIFs work because they create urgency. A standard commission check feels abstract — it arrives weeks later and blends into regular pay. A SPIF feels different. The reward is specific, visible, and time-limited. Research from the Incentive Research Foundation suggests that short-term cash incentives can boost sales activity by 20–30% when the target is clear and the timeline is short.\n\nHowever, SPIFs carry real risks. If used too often, salespeople start to wait for them before pushing certain products. This creates a dependency culture. The sales team stops selling on its own motivation and only accelerates when extra money is on the table. Compensation leaders call this \"SPIF fatigue,\" and it erodes the effectiveness of your base plan over time.\n\nAccelerators work differently. They are built directly into the commission structure. An accelerator is a higher commission rate that kicks in after a rep hits a specific performance threshold. A common design looks like this: a rep earns 8% commission on all revenue up to 100% of quota. Once they exceed quota, the rate jumps to 12% or even 15%. This higher rate is the accelerator.\n\nThe logic behind accelerators is powerful. They reward overperformance, not just target achievement. A rep who reaches 130% of quota does not just earn more money in total — they earn it at a faster rate per dollar. This design encourages top performers to keep pushing even after they hit their number.\n\nIn practice, accelerators are most effective when the quota is set fairly. If quotas are too easy, everyone hits the accelerator and the company overpays. If quotas are too hard, no one reaches the threshold and the accelerator has zero motivational effect. Good compensation design requires balance.\n\nTogether, SPIFs and accelerators serve different purposes. SPIFs are tactical — fast, flexible, and campaign-driven. Accelerators are structural — embedded in the plan and designed to reward consistent high performance. The best sales compensation programs use both tools, but use them wisely.",
-    "writing_task": "Choose **one** of the following concepts from the article and write **2–3 sentences** describing it in your own words. Do not copy sentences from the text. Use your own words as much as possible.\n\n**Option A:** Explain what a SPIF is and why companies use it.\n**Option B:** Explain how an accelerator works and what happens when a salesperson exceeds their quota.\n\nTry to include at least one number or example in your answer to make your explanation more concrete. Write simply and clearly — short sentences are fine.",
-    "date": "2026-12-02"
+    "session_num": 109,
+    "topic": "revenue operations",
+    "subtopic": "lead scoring models",
+    "article": "**Lead Scoring Models: Turning Data Into Sales Priorities**\n\nEvery sales team faces the same fundamental challenge: too many leads, not enough time. A sales representative who contacts every lead equally is wasting effort on people who will never buy and ignoring prospects who are ready to sign. Lead scoring models exist to solve this problem. They assign numerical values to leads based on specific behaviors and characteristics, helping revenue operations teams decide who deserves immediate attention.\n\nTraditional lead scoring relied heavily on demographic data. A company might give higher scores to leads from large enterprises, specific industries, or certain geographic regions. If a contact held a \"Director\" or \"VP\" title, they received extra points. This approach made intuitive sense, but it had a serious weakness: it ignored what leads actually *did*.\n\nBehavioral scoring changed the game. Modern models track actions such as visiting a pricing page, downloading a product demo, or attending a webinar. Research from Marketo found that leads who visit a pricing page are significantly more likely to convert than leads who only open marketing emails. When a lead downloads a case study *and* requests a demo within 48 hours, that combination of signals often predicts genuine purchase intent far more reliably than a job title alone.\n\nToday, most sophisticated revenue operations teams use a hybrid model that combines both approaches. They score leads on *fit* — does this person match our ideal customer profile? — and on *engagement* — is this person showing real interest right now? A small-business owner who visits the pricing page three times in one week might outscore a VP at a Fortune 500 company who opened a single newsletter.\n\nMachine learning is pushing this practice even further. Rather than relying on rules that humans define manually, predictive scoring models analyze historical conversion data to identify patterns that humans might miss. Salesforce and HubSpot both offer built-in predictive scoring tools. These systems continuously recalibrate as new data arrives, which means the model gets smarter over time.\n\nHowever, lead scoring is not a \"set it and forget it\" solution. Models trained on old data can become stale. If a company launches a new product or enters a new market, the original scoring logic may no longer apply. Revenue operations teams should audit their models quarterly and compare predicted scores against actual conversion outcomes.\n\nThe bottom line is straightforward. A well-designed lead scoring model saves time, aligns sales and marketing teams around shared priorities, and ultimately increases revenue. But it requires ongoing maintenance, honest data, and a willingness to challenge assumptions when the numbers stop making sense.",
+    "writing_task": "Write **2–3 sentences** summarizing the main argument of the article. Your summary should address:\n- **What problem** lead scoring models solve\n- **How the approach has evolved** (from traditional to modern methods)\n- **Why ongoing maintenance** is necessary\n\nTry to use your own words. Do not copy sentences directly from the text. Aim for clear, simple sentences.",
+    "date": "2026-12-03"
   }
 }
