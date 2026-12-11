@@ -1,8 +1,8 @@
 {
   "reading_level": 1,
   "writing_level": 1,
-  "session_count": 113,
-  "last_session_date": "2026-12-10",
+  "session_count": 114,
+  "last_session_date": "2026-12-11",
   "topic_history": [
     {
       "topic": "data science",
@@ -568,6 +568,11 @@
       "topic": "revenue operations",
       "subtopic": "CRM data hygiene",
       "date": "2026-12-10"
+    },
+    {
+      "topic": "sales compensation",
+      "subtopic": "commission plan design",
+      "date": "2026-12-11"
     }
   ],
   "recent_writing_scores": [
@@ -630,11 +635,11 @@
     "3. **Wrong verb form after auxiliary or complement structures** — e.g., \"allows models handling\" instead of \"allows models to handle,\" and \"while uses\" instead of \"while using.\" Student needs reinforcement of infinitive and gerund complement rules in English."
   ],
   "pending_evaluation": {
-    "session_num": 113,
-    "topic": "revenue operations",
-    "subtopic": "CRM data hygiene",
-    "article": "**Dirty Data, Dirty Decisions: Why CRM Hygiene Is a Revenue Problem**\n\nMost sales leaders know the feeling. A deal closes, but the CRM still shows it as \"negotiation.\" A rep calls a prospect who left the company eight months ago. A territory report counts the same account twice because someone entered it under two slightly different names. These are not just administrative annoyances. They are revenue problems.\n\nCRM data hygiene refers to the ongoing process of keeping customer relationship management data accurate, complete, and consistent. It sounds simple. In practice, it is one of the most persistent operational challenges in revenue organizations.\n\nThe numbers tell a painful story. Research from Salesforce suggests that poor data quality costs businesses an average of $9.7 million per year. Gartner estimates that data quality issues cost organizations roughly $12.9 million annually. The range is wide, but the direction is clear: bad data is expensive.\n\nSo where does the bad data come from? Often, it starts with manual entry. Sales reps are measured on calls, meetings, and closed deals — not on CRM accuracy. When they are rushing to log a call before their next meeting, they may skip fields, duplicate records, or use inconsistent naming formats. \"Acme Corp,\" \"Acme Corporation,\" and \"ACME\" might all be the same company, but the CRM treats them as three separate accounts.\n\nOutdated information is another major source of decay. Contacts change jobs frequently, especially in fast-moving industries like technology and financial services. Studies suggest that B2B contact data decays at a rate of approximately 25–30% per year. This means that roughly one in four contact records becomes inaccurate within twelve months without any active maintenance.\n\nThe consequences extend beyond operational friction. In revenue operations, clean data is the foundation for accurate forecasting. If pipeline data is unreliable, forecast models produce numbers that leaders cannot trust. This creates a cascade effect: poor forecasts lead to poor resource allocation, which affects hiring plans, marketing budgets, and quota-setting decisions.\n\nWhat does good hygiene practice look like? Leading organizations typically combine three elements. First, they establish data entry standards — clear rules about how records should be formatted and what fields are required. Second, they use automated deduplication tools to identify and merge duplicate records before they multiply. Third, they run regular data audits, reviewing record completeness and accuracy on a monthly or quarterly basis.\n\nThe cultural dimension matters too. CRM hygiene cannot live only in the operations team. When sales managers reinforce data accuracy as a professional standard — not just an IT request — reps are more likely to treat the CRM as a tool they maintain, not just a system they endure.\n\nClean data will not close deals by itself. But it creates the conditions for better decisions at every stage of the revenue process. And in competitive markets, better decisions compound over time.",
-    "writing_task": "Write **2–3 sentences** summarizing the main argument of the article.\n\nYour summary should answer these three questions:\n1. What is the core problem the article describes?\n2. What are the main causes or consequences of this problem?\n3. What solution or approach does the article recommend?\n\nWrite in your own words. Do not copy sentences directly from the article. Use simple, clear language — one idea per sentence is perfectly fine.\n\n**Example structure to guide you:**\n- Sentence 1: State the main problem.\n- Sentence 2: Explain why it matters or what causes it.\n- Sentence 3: Describe what organizations should do about it.",
-    "date": "2026-12-10"
+    "session_num": 114,
+    "topic": "sales compensation",
+    "subtopic": "commission plan design",
+    "article": "**Commission Plan Design: Why Simplicity Often Beats Sophistication**\n\nMany sales organizations make the same mistake when designing commission plans. They start with good intentions — reward the right behaviors, align incentives with company goals — and end up with a system so complex that salespeople cannot explain how they get paid. This is a serious problem.\n\nResearch from the Alexander Group, a sales consulting firm, suggests that when sales reps cannot easily calculate their own commission, they stop trusting the plan. And when trust breaks down, motivation follows. A rep who does not understand their payout is unlikely to change their selling behavior based on that plan. The commission structure becomes noise instead of signal.\n\nSo what does effective commission plan design actually look like in practice?\n\nFirst, consider the number of components. A well-designed plan typically has no more than three performance measures. For example, a software company might pay commission based on new annual recurring revenue (ARR), customer retention rate, and product mix — meaning which products the rep sells. Each measure connects directly to a strategic business goal. When you add a fourth or fifth measure, reps begin to focus on the easiest one and ignore the rest.\n\nSecond, think carefully about the accelerator structure. An accelerator is a higher commission rate that kicks in after a rep hits their quota. For instance, a rep might earn 8% commission up to 100% of quota, then 12% on every dollar above that threshold. This design rewards overperformance without changing the base economics of the plan. The key is to set the accelerator at a level that feels achievable but requires genuine effort.\n\nThird, timing matters more than many plan designers realize. If a rep closes a deal in January but does not receive commission until March, the psychological connection between behavior and reward weakens significantly. Best-practice companies pay commission within 30 days of invoice or cash collection, whichever comes first.\n\nFinally, avoid the common trap of using commission plans to fix non-compensation problems. If your reps are losing deals because the product lacks key features, no commission structure will solve that. Commission plans influence effort and focus. They cannot replace good products, strong sales management, or clear market positioning.\n\nThe most effective commission plans share one quality: a rep can explain them in under two minutes. If your plan requires a spreadsheet to understand, it probably needs redesign.",
+    "writing_task": "Write **2–3 sentences** summarizing the main argument of the article. Your sentences should answer these questions:\n\n- What is the **central problem** the article identifies with commission plans?\n- What is the **most important principle** the article recommends for good plan design?\n\nUse your own words. Do not copy sentences directly from the article. Keep each sentence short and clear.",
+    "date": "2026-12-11"
   }
 }
