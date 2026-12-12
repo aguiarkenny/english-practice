@@ -1,8 +1,8 @@
 {
   "reading_level": 1,
   "writing_level": 1,
-  "session_count": 114,
-  "last_session_date": "2026-12-11",
+  "session_count": 115,
+  "last_session_date": "2026-12-12",
   "topic_history": [
     {
       "topic": "data science",
@@ -573,6 +573,11 @@
       "topic": "sales compensation",
       "subtopic": "commission plan design",
       "date": "2026-12-11"
+    },
+    {
+      "topic": "revenue operations",
+      "subtopic": "pipeline forecasting",
+      "date": "2026-12-12"
     }
   ],
   "recent_writing_scores": [
@@ -635,11 +640,11 @@
     "3. **Wrong verb form after auxiliary or complement structures** — e.g., \"allows models handling\" instead of \"allows models to handle,\" and \"while uses\" instead of \"while using.\" Student needs reinforcement of infinitive and gerund complement rules in English."
   ],
   "pending_evaluation": {
-    "session_num": 114,
-    "topic": "sales compensation",
-    "subtopic": "commission plan design",
-    "article": "**Commission Plan Design: Why Simplicity Often Beats Sophistication**\n\nMany sales organizations make the same mistake when designing commission plans. They start with good intentions — reward the right behaviors, align incentives with company goals — and end up with a system so complex that salespeople cannot explain how they get paid. This is a serious problem.\n\nResearch from the Alexander Group, a sales consulting firm, suggests that when sales reps cannot easily calculate their own commission, they stop trusting the plan. And when trust breaks down, motivation follows. A rep who does not understand their payout is unlikely to change their selling behavior based on that plan. The commission structure becomes noise instead of signal.\n\nSo what does effective commission plan design actually look like in practice?\n\nFirst, consider the number of components. A well-designed plan typically has no more than three performance measures. For example, a software company might pay commission based on new annual recurring revenue (ARR), customer retention rate, and product mix — meaning which products the rep sells. Each measure connects directly to a strategic business goal. When you add a fourth or fifth measure, reps begin to focus on the easiest one and ignore the rest.\n\nSecond, think carefully about the accelerator structure. An accelerator is a higher commission rate that kicks in after a rep hits their quota. For instance, a rep might earn 8% commission up to 100% of quota, then 12% on every dollar above that threshold. This design rewards overperformance without changing the base economics of the plan. The key is to set the accelerator at a level that feels achievable but requires genuine effort.\n\nThird, timing matters more than many plan designers realize. If a rep closes a deal in January but does not receive commission until March, the psychological connection between behavior and reward weakens significantly. Best-practice companies pay commission within 30 days of invoice or cash collection, whichever comes first.\n\nFinally, avoid the common trap of using commission plans to fix non-compensation problems. If your reps are losing deals because the product lacks key features, no commission structure will solve that. Commission plans influence effort and focus. They cannot replace good products, strong sales management, or clear market positioning.\n\nThe most effective commission plans share one quality: a rep can explain them in under two minutes. If your plan requires a spreadsheet to understand, it probably needs redesign.",
-    "writing_task": "Write **2–3 sentences** summarizing the main argument of the article. Your sentences should answer these questions:\n\n- What is the **central problem** the article identifies with commission plans?\n- What is the **most important principle** the article recommends for good plan design?\n\nUse your own words. Do not copy sentences directly from the article. Keep each sentence short and clear.",
-    "date": "2026-12-11"
+    "session_num": 115,
+    "topic": "revenue operations",
+    "subtopic": "pipeline forecasting",
+    "article": "**Pipeline Forecasting: Why Most Sales Teams Are Flying Blind**\n\nEvery quarter, sales leaders sit in forecast review meetings and make confident predictions. They say things like: \"We'll close $4.2 million this quarter.\" But when the quarter ends, the actual number is $3.1 million. This gap — between forecast and reality — is one of the most expensive problems in revenue operations.\n\nPipeline forecasting is the process of predicting how much revenue a company will generate from its current sales pipeline. A pipeline is a collection of open deals at different stages, from early conversations to contracts ready to sign. Forecasting means estimating which deals will close, when they will close, and for how much money.\n\nMost companies still rely on a method called **stage-based forecasting**. In this approach, each deal stage gets a probability percentage. For example, a deal in \"Proposal Sent\" might have a 50% probability of closing. A deal in \"Contract Negotiation\" might have an 80% probability. The forecast is then calculated by multiplying each deal's value by its probability.\n\nThis method sounds logical, but it has a serious flaw. The probability percentages are usually set once — during CRM configuration — and rarely updated. They do not reflect real historical data. In practice, a company might close only 30% of its \"Proposal Sent\" deals, not 50%. Using inflated probabilities creates an optimistic forecast that consistently misses the target.\n\nA more reliable approach uses **historical conversion rates**. Instead of assigning fixed probabilities, revenue operations teams analyze past data. They ask: \"Of all deals that reached the Proposal stage in the last 12 months, what percentage actually closed?\" If the real answer is 32%, then the forecast uses 32% — not an arbitrary number from a dropdown menu.\n\nCompanies like Clari and Gong have built entire platforms around this idea. They use machine learning to analyze deal signals — email activity, call frequency, stakeholder engagement — and generate more accurate predictions. A deal with no email response in 30 days is probably not closing this quarter, regardless of its stage.\n\nThere is also the problem of **pipeline coverage**. Most sales organizations need 3x to 4x pipeline coverage to hit their quota. This means: if the quarterly target is $1 million, the team needs $3–4 million in active pipeline. Without enough coverage, even a perfect forecasting model cannot save the quarter.\n\nAccurate pipeline forecasting is not just about better spreadsheets. It requires clean data, honest deal reviews, and a culture where salespeople update their CRM regularly. When these elements work together, revenue operations teams can move from reactive reporting to proactive decision-making. That shift can be worth millions.",
+    "writing_task": "Write **2–3 sentences** summarizing the main argument of the article. In your sentences, explain:\n\n- **Why** traditional stage-based forecasting is unreliable\n- **What** a better approach looks like\n\nUse your own words. Do not copy sentences from the article. Try to use at least one of the vocabulary terms from the Vocabulary Spotlight below.\n\n**Example sentence starter (optional):** *\"The article argues that most companies forecast revenue by...\"*",
+    "date": "2026-12-12"
   }
 }
