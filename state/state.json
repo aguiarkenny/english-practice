@@ -1,8 +1,8 @@
 {
   "reading_level": 1,
   "writing_level": 1,
-  "session_count": 115,
-  "last_session_date": "2026-12-12",
+  "session_count": 116,
+  "last_session_date": "2026-12-15",
   "topic_history": [
     {
       "topic": "data science",
@@ -578,6 +578,11 @@
       "topic": "revenue operations",
       "subtopic": "pipeline forecasting",
       "date": "2026-12-12"
+    },
+    {
+      "topic": "sales compensation",
+      "subtopic": "SPIFs and accelerators",
+      "date": "2026-12-15"
     }
   ],
   "recent_writing_scores": [
@@ -640,11 +645,11 @@
     "3. **Wrong verb form after auxiliary or complement structures** — e.g., \"allows models handling\" instead of \"allows models to handle,\" and \"while uses\" instead of \"while using.\" Student needs reinforcement of infinitive and gerund complement rules in English."
   ],
   "pending_evaluation": {
-    "session_num": 115,
-    "topic": "revenue operations",
-    "subtopic": "pipeline forecasting",
-    "article": "**Pipeline Forecasting: Why Most Sales Teams Are Flying Blind**\n\nEvery quarter, sales leaders sit in forecast review meetings and make confident predictions. They say things like: \"We'll close $4.2 million this quarter.\" But when the quarter ends, the actual number is $3.1 million. This gap — between forecast and reality — is one of the most expensive problems in revenue operations.\n\nPipeline forecasting is the process of predicting how much revenue a company will generate from its current sales pipeline. A pipeline is a collection of open deals at different stages, from early conversations to contracts ready to sign. Forecasting means estimating which deals will close, when they will close, and for how much money.\n\nMost companies still rely on a method called **stage-based forecasting**. In this approach, each deal stage gets a probability percentage. For example, a deal in \"Proposal Sent\" might have a 50% probability of closing. A deal in \"Contract Negotiation\" might have an 80% probability. The forecast is then calculated by multiplying each deal's value by its probability.\n\nThis method sounds logical, but it has a serious flaw. The probability percentages are usually set once — during CRM configuration — and rarely updated. They do not reflect real historical data. In practice, a company might close only 30% of its \"Proposal Sent\" deals, not 50%. Using inflated probabilities creates an optimistic forecast that consistently misses the target.\n\nA more reliable approach uses **historical conversion rates**. Instead of assigning fixed probabilities, revenue operations teams analyze past data. They ask: \"Of all deals that reached the Proposal stage in the last 12 months, what percentage actually closed?\" If the real answer is 32%, then the forecast uses 32% — not an arbitrary number from a dropdown menu.\n\nCompanies like Clari and Gong have built entire platforms around this idea. They use machine learning to analyze deal signals — email activity, call frequency, stakeholder engagement — and generate more accurate predictions. A deal with no email response in 30 days is probably not closing this quarter, regardless of its stage.\n\nThere is also the problem of **pipeline coverage**. Most sales organizations need 3x to 4x pipeline coverage to hit their quota. This means: if the quarterly target is $1 million, the team needs $3–4 million in active pipeline. Without enough coverage, even a perfect forecasting model cannot save the quarter.\n\nAccurate pipeline forecasting is not just about better spreadsheets. It requires clean data, honest deal reviews, and a culture where salespeople update their CRM regularly. When these elements work together, revenue operations teams can move from reactive reporting to proactive decision-making. That shift can be worth millions.",
-    "writing_task": "Write **2–3 sentences** summarizing the main argument of the article. In your sentences, explain:\n\n- **Why** traditional stage-based forecasting is unreliable\n- **What** a better approach looks like\n\nUse your own words. Do not copy sentences from the article. Try to use at least one of the vocabulary terms from the Vocabulary Spotlight below.\n\n**Example sentence starter (optional):** *\"The article argues that most companies forecast revenue by...\"*",
-    "date": "2026-12-12"
+    "session_num": 116,
+    "topic": "sales compensation",
+    "subtopic": "SPIFs and accelerators",
+    "article": "**SPIFs and Accelerators: Short-Term Levers With Long-Term Consequences**\n\nSales compensation plans are designed to drive consistent behavior over time. But sometimes, a business needs to move faster. That is where SPIFs and accelerators come in. Both tools can produce impressive results when used correctly. However, they also carry risks that many companies underestimate.\n\nA SPIF, or Sales Performance Incentive Fund, is a short-term cash bonus paid to sales reps for hitting a specific target. These targets are usually narrow and time-bound. For example, a software company might offer a $500 SPIF to any rep who closes two new contracts in a specific product line before the end of the quarter. SPIFs are especially common when a company launches a new product and needs to accelerate early adoption. They work because they create urgency. A rep who is juggling five different priorities will naturally focus on the one that pays extra cash today.\n\nAccelerators work differently. They are built directly into the commission structure. Once a rep exceeds their quota, their commission rate increases. A typical design might look like this: a rep earns 8% commission on revenue up to 100% of quota, then 12% on any revenue above that threshold. This higher rate is the accelerator. It rewards overperformance and encourages top reps to keep pushing even after they have already hit their number.\n\nBoth tools are powerful, but they create risks if poorly designed. SPIFs, for instance, can cause what analysts call \"sandbagging.\" This happens when reps hold back deals from one period and time them to coincide with a SPIF payout. The company thinks the SPIF generated new revenue, but the rep simply shifted existing pipeline. A 2022 survey by the Alexander Group found that over 40% of sales operations leaders reported this kind of timing manipulation as a frequent problem with SPIF programs.\n\nAccelerators carry a different risk: cost unpredictability. If quota targets are set too low, a large portion of the sales team may hit the accelerator threshold. This can cause commission expenses to spike well beyond plan. Finance teams often push back on accelerator designs precisely because of this exposure.\n\nThe best compensation teams treat SPIFs and accelerators as surgical tools. They define clear objectives before launching a SPIF. They model accelerator costs under multiple quota attainment scenarios before finalizing plan design. They also monitor rep behavior closely after each initiative to detect unintended consequences.\n\nUsed well, SPIFs create focus. Accelerators create ambition. Together, they can transform a good sales quarter into an exceptional one. But the design details matter enormously.",
+    "writing_task": "Write **2–3 sentences** summarizing the main argument of this article.\n\nYour summary should answer these three questions:\n- What do SPIFs and accelerators do for a sales team?\n- What is the main risk associated with each tool?\n- What does the article say companies should do to use these tools effectively?\n\nWrite in simple, complete sentences. You do not need to use technical terms, but try to use at least one from the Vocabulary Spotlight below.",
+    "date": "2026-12-15"
   }
 }
