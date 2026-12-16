@@ -1,8 +1,8 @@
 {
   "reading_level": 1,
   "writing_level": 1,
-  "session_count": 116,
-  "last_session_date": "2026-12-15",
+  "session_count": 117,
+  "last_session_date": "2026-12-16",
   "topic_history": [
     {
       "topic": "data science",
@@ -583,6 +583,11 @@
       "topic": "sales compensation",
       "subtopic": "SPIFs and accelerators",
       "date": "2026-12-15"
+    },
+    {
+      "topic": "revenue operations",
+      "subtopic": "lead scoring models",
+      "date": "2026-12-16"
     }
   ],
   "recent_writing_scores": [
@@ -645,11 +650,11 @@
     "3. **Wrong verb form after auxiliary or complement structures** — e.g., \"allows models handling\" instead of \"allows models to handle,\" and \"while uses\" instead of \"while using.\" Student needs reinforcement of infinitive and gerund complement rules in English."
   ],
   "pending_evaluation": {
-    "session_num": 116,
-    "topic": "sales compensation",
-    "subtopic": "SPIFs and accelerators",
-    "article": "**SPIFs and Accelerators: Short-Term Levers With Long-Term Consequences**\n\nSales compensation plans are designed to drive consistent behavior over time. But sometimes, a business needs to move faster. That is where SPIFs and accelerators come in. Both tools can produce impressive results when used correctly. However, they also carry risks that many companies underestimate.\n\nA SPIF, or Sales Performance Incentive Fund, is a short-term cash bonus paid to sales reps for hitting a specific target. These targets are usually narrow and time-bound. For example, a software company might offer a $500 SPIF to any rep who closes two new contracts in a specific product line before the end of the quarter. SPIFs are especially common when a company launches a new product and needs to accelerate early adoption. They work because they create urgency. A rep who is juggling five different priorities will naturally focus on the one that pays extra cash today.\n\nAccelerators work differently. They are built directly into the commission structure. Once a rep exceeds their quota, their commission rate increases. A typical design might look like this: a rep earns 8% commission on revenue up to 100% of quota, then 12% on any revenue above that threshold. This higher rate is the accelerator. It rewards overperformance and encourages top reps to keep pushing even after they have already hit their number.\n\nBoth tools are powerful, but they create risks if poorly designed. SPIFs, for instance, can cause what analysts call \"sandbagging.\" This happens when reps hold back deals from one period and time them to coincide with a SPIF payout. The company thinks the SPIF generated new revenue, but the rep simply shifted existing pipeline. A 2022 survey by the Alexander Group found that over 40% of sales operations leaders reported this kind of timing manipulation as a frequent problem with SPIF programs.\n\nAccelerators carry a different risk: cost unpredictability. If quota targets are set too low, a large portion of the sales team may hit the accelerator threshold. This can cause commission expenses to spike well beyond plan. Finance teams often push back on accelerator designs precisely because of this exposure.\n\nThe best compensation teams treat SPIFs and accelerators as surgical tools. They define clear objectives before launching a SPIF. They model accelerator costs under multiple quota attainment scenarios before finalizing plan design. They also monitor rep behavior closely after each initiative to detect unintended consequences.\n\nUsed well, SPIFs create focus. Accelerators create ambition. Together, they can transform a good sales quarter into an exceptional one. But the design details matter enormously.",
-    "writing_task": "Write **2–3 sentences** summarizing the main argument of this article.\n\nYour summary should answer these three questions:\n- What do SPIFs and accelerators do for a sales team?\n- What is the main risk associated with each tool?\n- What does the article say companies should do to use these tools effectively?\n\nWrite in simple, complete sentences. You do not need to use technical terms, but try to use at least one from the Vocabulary Spotlight below.",
-    "date": "2026-12-15"
+    "session_num": 117,
+    "topic": "revenue operations",
+    "subtopic": "lead scoring models",
+    "article": "**Lead Scoring Models: Turning Data Into Sales Priorities**\n\nEvery sales team faces the same fundamental problem: too many leads, not enough time. A sales representative can only make so many calls in a day. The question is not *how many* leads exist — it is *which* leads deserve attention first. This is exactly the problem that lead scoring models are designed to solve.\n\nA lead scoring model assigns a numerical value to each potential customer based on specific criteria. These criteria typically fall into two categories: demographic fit and behavioral signals. Demographic fit includes characteristics like company size, industry, job title, and geographic location. Behavioral signals capture what a prospect actually *does* — visiting a pricing page, downloading a whitepaper, attending a webinar, or opening multiple emails in a short period.\n\nIn practice, most organizations start with a simple points-based system. A lead from a target industry might receive 20 points. A lead who visits the pricing page receives 15 additional points. If the total score crosses a predefined threshold — say, 60 points — the lead is flagged as \"sales-ready\" and routed to a representative immediately.\n\nHowever, simple points-based models have real limitations. They treat all behaviors as equally predictive, regardless of what the data actually shows. A more sophisticated approach uses machine learning to analyze historical conversion data and identify which combinations of signals truly predict a closed deal. For example, one B2B software company discovered that leads who watched a product demo video *and* worked at companies with fewer than 500 employees converted at three times the average rate. A static points model would have missed this interaction effect entirely.\n\nThis is where revenue operations (RevOps) teams add critical value. RevOps professionals maintain the data infrastructure that feeds scoring models. They also run regular audits to check whether the model's predictions still match reality. Markets change, buyer behavior evolves, and a scoring model built in 2022 may perform poorly in 2025 without recalibration.\n\nOne common pitfall is treating lead scoring as a one-time project rather than an ongoing process. Organizations that revisit their models quarterly — validating predictions against actual outcomes — consistently outperform those that set a model and forget it. According to research from Forrester, companies with mature lead management practices generate 50% more sales-ready leads at 33% lower cost.\n\nThe key takeaway for any RevOps professional is this: a lead scoring model is not a static formula. It is a living system that requires continuous feedback between sales data, marketing signals, and business outcomes. When built and maintained carefully, it transforms a chaotic pipeline into a disciplined, data-driven sales motion.",
+    "writing_task": "Write **2–3 sentences** summarizing the main argument of the article.\n\nYour summary should answer these three questions:\n1. **What problem** does lead scoring solve for sales teams?\n2. **Why are simple models not enough**, according to the article?\n3. **What does the article say** about how often scoring models should be reviewed?\n\nWrite in complete sentences. Use your own words — do not copy sentences directly from the text.",
+    "date": "2026-12-16"
   }
 }
