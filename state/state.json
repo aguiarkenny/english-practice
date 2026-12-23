@@ -1,8 +1,8 @@
 {
   "reading_level": 1,
   "writing_level": 1,
-  "session_count": 121,
-  "last_session_date": "2026-12-22",
+  "session_count": 122,
+  "last_session_date": "2026-12-23",
   "topic_history": [
     {
       "topic": "data science",
@@ -608,6 +608,11 @@
       "topic": "revenue operations",
       "subtopic": "CRM data hygiene",
       "date": "2026-12-22"
+    },
+    {
+      "topic": "sales compensation",
+      "subtopic": "commission plan design",
+      "date": "2026-12-23"
     }
   ],
   "recent_writing_scores": [
@@ -670,11 +675,11 @@
     "3. **Wrong verb form after auxiliary or complement structures** — e.g., \"allows models handling\" instead of \"allows models to handle,\" and \"while uses\" instead of \"while using.\" Student needs reinforcement of infinitive and gerund complement rules in English."
   ],
   "pending_evaluation": {
-    "session_num": 121,
-    "topic": "revenue operations",
-    "subtopic": "CRM data hygiene",
-    "article": "**Why Dirty Data Is Costing Your Sales Team More Than You Think**\n\nIn revenue operations, few problems are as expensive and as invisible as poor CRM data hygiene. A 2023 report by Gartner estimated that bad data costs organizations an average of $12.9 million per year. Yet many companies treat data quality as a low-priority housekeeping task rather than a strategic business concern.\n\nSo what exactly is CRM data hygiene? Simply put, it refers to the ongoing process of keeping your customer relationship management system accurate, complete, and consistent. This includes removing duplicate records, correcting outdated contact information, standardizing data entry formats, and filling in missing fields that are critical for reporting.\n\nConsider a common scenario. A sales representative closes a deal with a company called \"Acme Corp.\" Two weeks later, a colleague enters the same company as \"ACME Corporation.\" Now your CRM has two separate accounts for the same customer. Reports become unreliable. Territory assignments get confused. And when leadership asks for a revenue forecast, the numbers simply do not add up.\n\nThis kind of fragmentation has real consequences. Sales teams waste time chasing leads that have already converted. Marketing campaigns reach the wrong contacts. Commission calculations become disputed because the underlying deal data is inconsistent. In sales compensation specifically, dirty data is a frequent trigger for plan disputes and overpayments.\n\nThe solution requires both process and technology. On the process side, companies benefit from establishing clear data entry standards. For example, defining whether a company name should include \"Inc.\" or \"LLC\" may seem trivial, but consistency at scale prevents major reporting problems. Regular data audits — often quarterly — help catch issues before they compound.\n\nOn the technology side, tools like Salesforce's duplicate management rules, or third-party platforms like ZoomInfo and Clearbit, can automatically flag or enrich records. These tools compare incoming data against existing records and external databases to identify conflicts or gaps.\n\nHowever, technology alone is not enough. The human element matters deeply. Sales reps are often in a hurry. They enter data quickly and move on. This is why RevOps teams benefit from building data quality checks directly into the sales workflow. For instance, making certain fields mandatory before a deal can move to the next pipeline stage creates a natural enforcement point.\n\nUltimately, clean CRM data is not just an operational detail. It is the foundation on which accurate forecasting, fair compensation, and effective go-to-market strategy are built. Companies that invest in data hygiene do not just run cleaner reports. They make better decisions, faster.",
-    "writing_task": "**Your task:** Write 2–3 sentences in your own words describing what happens when a company has duplicate records in its CRM. Use the scenario from the article as a reference, but do not copy the sentences directly. Try to explain **why** duplicates are a problem and **what kind of work** becomes harder because of them.\n\n*Example of what you might address:* What is a duplicate record? Why does it cause confusion? What specific business activities are affected?",
-    "date": "2026-12-22"
+    "session_num": 122,
+    "topic": "sales compensation",
+    "subtopic": "commission plan design",
+    "article": "**The Hidden Cost of a Bad Commission Plan**\n\nMost sales leaders know that commission plans drive behavior. But fewer realize how quickly a poorly designed plan can destroy both revenue and team morale. Designing an effective commission plan is not just about paying salespeople fairly — it is about aligning financial incentives with the company's actual strategic goals.\n\nA common mistake is using a flat commission rate for every deal. For example, imagine a software company that pays 8% on all contracts, regardless of size, margin, or product type. In this case, salespeople will naturally chase the easiest deals to close, even if those deals are low-margin or involve products the company wants to phase out. The plan is simple, but it is working against the business.\n\nA better approach uses differentiated commission rates. High-priority products might earn a 12% rate, while legacy products earn only 4%. This structure sends a clear signal to the sales team about where to focus their energy. Companies like Salesforce and HubSpot have used this method to successfully shift their sales teams toward higher-value product lines during critical growth phases.\n\nAnother key design element is the commission threshold, also called a quota. Setting the right quota is surprisingly difficult. If quotas are too high, most salespeople will give up before they reach them. Research from the Sales Management Association suggests that companies where fewer than 40% of reps hit their quota experience significantly higher turnover. On the other hand, if quotas are too low, the company overpays and loses profitability.\n\nAccelerators are another powerful tool. An accelerator is an increased commission rate that activates once a salesperson exceeds their quota. For instance, a rep might earn 8% on deals up to 100% of quota, then 14% on every dollar above that threshold. This design rewards top performers and encourages overachievement rather than stopping at the minimum target.\n\nFinally, plan complexity is a real risk. If a salesperson cannot explain their own commission calculation in two minutes, the plan is probably too complicated. Complex plans create distrust. When reps are unsure how they will be paid, they lose motivation and may focus energy on disputing their pay rather than selling.\n\nThe best commission plans share three qualities: they are simple enough to understand quickly, flexible enough to reflect business priorities, and generous enough to attract and retain strong talent. Getting this balance right is one of the most valuable — and underestimated — challenges in revenue operations.",
+    "writing_task": "Read the article carefully. Then write **2–3 sentences** summarizing the main argument.\n\nYour summary should answer these questions:\n- What is the article's central claim about commission plan design?\n- What happens when a commission plan is poorly designed?\n- What qualities does the article say a good plan should have?\n\nWrite in your own words. Do not copy sentences directly from the text. Use simple, clear language.",
+    "date": "2026-12-23"
   }
 }
