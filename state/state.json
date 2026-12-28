@@ -1,8 +1,8 @@
 {
   "reading_level": 1,
   "writing_level": 1,
-  "session_count": 124,
-  "last_session_date": "2026-12-25",
+  "session_count": 125,
+  "last_session_date": "2026-12-28",
   "topic_history": [
     {
       "topic": "data science",
@@ -623,6 +623,11 @@
       "topic": "sales compensation",
       "subtopic": "SPIFs and accelerators",
       "date": "2026-12-25"
+    },
+    {
+      "topic": "revenue operations",
+      "subtopic": "lead scoring models",
+      "date": "2026-12-28"
     }
   ],
   "recent_writing_scores": [
@@ -685,11 +690,11 @@
     "3. **Wrong verb form after auxiliary or complement structures** — e.g., \"allows models handling\" instead of \"allows models to handle,\" and \"while uses\" instead of \"while using.\" Student needs reinforcement of infinitive and gerund complement rules in English."
   ],
   "pending_evaluation": {
-    "session_num": 124,
-    "topic": "sales compensation",
-    "subtopic": "SPIFs and accelerators",
-    "article": "**SPIFs and Accelerators: The Short-Term Levers Behind Sales Performance**\n\nSales compensation plans are built for the long game. Base salaries and standard commissions reward consistent performance over a quarter or a year. But what happens when a company needs results *now*? That is where SPIFs and accelerators come in.\n\nA SPIF — Sales Performance Incentive Fund — is a short-term cash bonus designed to drive immediate behavior. Think of it as a targeted push rather than a steady pull. A software company might offer a $500 SPIF for every enterprise license sold in a single week. The goal is simple: focus the sales team's attention on one specific product, deal type, or customer segment, right now.\n\nSPIFs work best when they are time-boxed and specific. A SPIF that runs for a full quarter starts to feel like a regular commission, and it loses its urgency. The most effective SPIFs last between one and four weeks. Research from the Incentive Research Foundation found that short-duration incentives generate a stronger behavioral response than longer programs with similar payout values.\n\nAccelerators work differently. Instead of rewarding a specific action, they reward volume and overperformance. An accelerator is a higher commission rate that kicks in after a rep hits a certain threshold — usually 100% of quota. For example, a rep might earn 8% commission on all deals up to quota. Once she exceeds quota, that rate jumps to 12% for every dollar above the threshold. This structure motivates top performers to keep selling even after they have already \"won\" for the month.\n\nSome plans use tiered accelerators. At 110% of quota, the rate might be 12%. At 125%, it climbs to 15%. At 150%, it reaches 20%. These tiers create multiple psychological targets for the rep to chase, which sustains motivation across a wider performance range.\n\nHowever, both tools carry risks. SPIFs can backfire if they conflict with the main compensation plan. A rep who earns more from a SPIF than from her regular commission may start gaming the timing of her deals, holding back closings to align them with the incentive window. Accelerators, meanwhile, can create \"sandbagging\" — a behavior where reps deliberately underperform in one period to protect a lower quota in the next.\n\nRevenue operations teams play a critical role here. They monitor for these patterns, model payout scenarios, and recommend plan adjustments before problems grow. Good compensation design is not just about motivating salespeople. It is about building a system that is fair, predictable, and aligned with company revenue goals.",
-    "writing_task": "Choose **one** of the following concepts from the article and write **2–3 sentences** describing it in your own words. Use simple, clear language. Do not copy sentences from the text.\n\n**Option A:** Explain what a SPIF is and why companies use it.\n**Option B:** Explain how an accelerator works when a sales rep exceeds their quota.\n\n*Tip: Start your sentence with a subject and a verb. For example: \"A SPIF is a type of bonus that...\" or \"An accelerator is a rule that...\"*",
-    "date": "2026-12-25"
+    "session_num": 125,
+    "topic": "revenue operations",
+    "subtopic": "lead scoring models",
+    "article": "**Lead Scoring Models: Turning Data Into Sales Priorities**\n\nEvery sales team faces the same challenge: too many leads, not enough time. A lead scoring model helps solve this problem. It assigns a numerical value to each potential customer based on specific behaviors and characteristics. The goal is simple — help sales representatives focus on the leads most likely to convert into paying customers.\n\nThere are two main types of lead scoring. The first is **rule-based scoring**. In this approach, a revenue operations team manually defines the rules. For example, a lead who visits the pricing page gets 20 points. A lead with a job title of \"VP of Sales\" gets 15 points. A lead from a company with more than 500 employees gets 10 points. These rules are transparent and easy to explain to stakeholders. However, they depend heavily on assumptions that may not reflect real customer behavior.\n\nThe second type is **predictive lead scoring**. This approach uses machine learning algorithms to analyze historical data. The model looks at thousands of past deals — both wins and losses — and identifies patterns that humans might miss. For instance, the model might discover that leads who attend a live product demo within the first 48 hours have a 3x higher close rate than average. No human analyst had noticed this pattern before.\n\nIn practice, most companies start with rule-based scoring and evolve toward predictive models as their data matures. A B2B SaaS company with two years of CRM data might begin building a simple logistic regression model. As the dataset grows, they can introduce more sophisticated techniques.\n\nOne critical concept in lead scoring is the difference between **fit** and **engagement**. Fit refers to how well a lead matches your ideal customer profile — their industry, company size, and geography. Engagement refers to what the lead actually does — emails opened, pages visited, demos requested. A strong lead score typically combines both dimensions. A perfect-fit company that never engages with your content is not necessarily a hot lead. Conversely, a highly engaged contact from a company that is too small for your product may not be a good investment of sales time either.\n\nRevenue operations teams play a central role in building, maintaining, and improving these models. They work closely with marketing, sales, and data science to ensure the model stays accurate over time. Lead scoring is not a one-time project. It requires regular recalibration — especially after major product launches, market expansions, or shifts in buyer behavior.\n\nDone well, a lead scoring model can reduce wasted sales effort by 30–40% and increase conversion rates significantly. It transforms gut instinct into a data-driven priority system that benefits the entire revenue organization.",
+    "writing_task": "**Your Task:**\n\nThe article explains the difference between **fit** and **engagement** in lead scoring.\n\nWrite **2–3 sentences** describing this difference in your own words. Try to use at least one of these sentence starters if you need help:\n\n- *\"Fit means that a lead...\"*\n- *\"Engagement refers to...\"*\n- *\"A good lead score considers both...\"*\n\n**Focus on:** explaining what each concept means AND why using only one of them is not enough.",
+    "date": "2026-12-28"
   }
 }
