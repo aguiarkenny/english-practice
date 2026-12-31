@@ -1,8 +1,8 @@
 {
   "reading_level": 1,
   "writing_level": 1,
-  "session_count": 127,
-  "last_session_date": "2026-12-30",
+  "session_count": 128,
+  "last_session_date": "2026-12-31",
   "topic_history": [
     {
       "topic": "data science",
@@ -638,6 +638,11 @@
       "topic": "revenue operations",
       "subtopic": "sales cycle analysis",
       "date": "2026-12-30"
+    },
+    {
+      "topic": "sales compensation",
+      "subtopic": "pay mix and OTE",
+      "date": "2026-12-31"
     }
   ],
   "recent_writing_scores": [
@@ -700,11 +705,11 @@
     "3. **Wrong verb form after auxiliary or complement structures** — e.g., \"allows models handling\" instead of \"allows models to handle,\" and \"while uses\" instead of \"while using.\" Student needs reinforcement of infinitive and gerund complement rules in English."
   ],
   "pending_evaluation": {
-    "session_num": 127,
-    "topic": "revenue operations",
-    "subtopic": "sales cycle analysis",
-    "article": "**Why Your Sales Cycle Length Is Telling You Something Important**\n\nMost revenue operations teams track whether deals close. Fewer teams ask a more valuable question: *how long* does it take, and why does that time vary so much between deals?\n\nSales cycle length — the number of days from first contact to closed deal — is one of the most informative metrics in revenue operations. When analyzed carefully, it reveals patterns that can improve forecasting accuracy, resource allocation, and sales strategy.\n\nConsider a SaaS company selling to mid-market companies. Their average sales cycle is 45 days. But when the RevOps analyst segments the data by deal size, an interesting pattern emerges. Deals under $10,000 close in 28 days on average. Deals between $10,000 and $50,000 take 60 days. This difference is not random. Larger deals involve more stakeholders, require security reviews, and often need executive approval. Understanding this pattern allows the team to build more accurate revenue forecasts by deal segment.\n\nCycle length also exposes problems in the sales process itself. If deals consistently stall at the proposal stage, that signals a specific friction point. Maybe the pricing structure is confusing, or maybe sales reps are sending proposals too early — before the buyer fully understands the value. A spike in average cycle length after a product update often means the sales team needs better messaging tools or training.\n\nOne practical approach is *cohort analysis*. Instead of looking at all closed deals together, analysts group deals by the month they entered the pipeline. Then they track how long each cohort takes to convert. This method removes the noise created by mixing very old and very new deals in the same calculation.\n\nAnother useful technique is *stage-by-stage duration analysis*. Rather than measuring total cycle length, teams break the cycle into stages: prospecting, discovery, proposal, negotiation, and close. By measuring average time in each stage, RevOps teams can identify exactly where velocity is lost. If discovery takes 5 days for small deals but 22 days for enterprise deals, that is a specific, actionable insight.\n\nSales cycle analysis becomes even more powerful when combined with win rate data. A short cycle with a low win rate may mean reps are rushing deals or pursuing unqualified leads. A long cycle with a high win rate might be acceptable — or it might still represent an opportunity to compress time and free up capacity.\n\nThe goal is not simply to make every cycle shorter. The goal is to understand *why* cycles have the length they do, and then make intentional choices about where to invest time, tools, and training.",
-    "writing_task": "**Your task:** Write 2–3 sentences explaining what **stage-by-stage duration analysis** is and why it is more useful than just measuring the total sales cycle length. Use your own words. Do not copy sentences from the article directly.\n\n**Guidance:** Try to answer these two questions in your sentences:\n- What does stage-by-stage duration analysis measure?\n- What problem does it help solve that total cycle length cannot?",
-    "date": "2026-12-30"
+    "session_num": 128,
+    "topic": "sales compensation",
+    "subtopic": "pay mix and OTE",
+    "article": "**Pay Mix and OTE: The Architecture of Sales Compensation**\n\nWhen companies design sales compensation plans, two concepts sit at the center of every decision: OTE and pay mix. Understanding how they work together can mean the difference between a sales team that performs and one that underperforms.\n\n**What Is OTE?**\n\nOTE stands for On-Target Earnings. It represents the total amount a salesperson earns when they hit 100% of their quota. OTE includes both a fixed salary and a variable component. For example, if a sales representative has an OTE of $120,000, they might earn $80,000 as a base salary and $40,000 as a bonus when they achieve their sales target.\n\nOTE is not a guaranteed number. It is a performance benchmark. High performers can exceed it. Underperformers will fall short of it. This distinction matters enormously when recruiting and setting expectations.\n\n**What Is Pay Mix?**\n\nPay mix describes the ratio between the fixed and variable portions of total compensation. It is usually expressed as two numbers that add up to 100. A 70/30 pay mix means 70% of OTE comes from base salary and 30% comes from variable pay, such as commissions or bonuses.\n\nPay mix signals how much financial risk a company places on the salesperson. A more aggressive mix, like 50/50, tells the rep that their income depends heavily on results. A conservative mix, like 80/20, offers more income security but weaker performance incentives.\n\n**How Companies Choose Pay Mix**\n\nThe right pay mix depends on the nature of the sales role. According to WorldatWork and Alexander Group research, inside sales roles in SaaS companies typically use a 60/40 or 70/30 mix. Enterprise account executives, who manage longer sales cycles and complex negotiations, often see 50/50 structures because their influence on outcomes is more direct and measurable.\n\nConsider a software company with two sales roles. The first is an inbound sales development representative who qualifies leads generated by marketing. Because their influence on the final sale is indirect, the company uses an 80/20 mix. The second role is a field enterprise sales executive who owns the entire deal cycle. Here, a 50/50 mix better reflects their accountability and motivates larger deal sizes.\n\n**Why This Architecture Matters**\n\nPay mix and OTE are not just compensation details. They communicate company values and shape behavior. If a company wants salespeople to prioritize long-term relationships over short-term revenue, a conservative mix with retention bonuses makes sense. If the goal is aggressive new logo acquisition, a more variable structure drives urgency.\n\nGetting this architecture right reduces unwanted attrition and improves quota attainment across the team. Getting it wrong can cost a company both talent and revenue.",
+    "writing_task": "Write **2–3 sentences** summarizing the main argument of this article. Your summary should answer these three questions in a natural and connected way:\n\n1. What are OTE and pay mix?\n2. How does the nature of a sales role affect the pay mix a company chooses?\n3. Why do these two concepts matter beyond just numbers?\n\nWrite your sentences as a short paragraph — not a list. Use your own words as much as possible.",
+    "date": "2026-12-31"
   }
 }
